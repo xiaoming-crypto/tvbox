@@ -33,6 +33,10 @@
 >>>>>>> upstream/master
 =======
     {"key": "红果短剧","name": "红果 • 短剧","type": 3,"api": "./py/红果短剧.py","genre": "shortdrama"},
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
+    {"key": "jsdb","name": "金陵 • 影视","type": 3,"api": "./py/jsdb.py","searchable": 1,"quickSearch": 1,"filterable": 1,"changeable": 1},
 >>>>>>> upstream/master
     {"key": "热播影视","name": "热播 • APP","type": 3,"api": "csp_AppRJ","searchable": 1,"quickSearch": 1,"filterable": 0,"ext": {"url": "http://v.rbotv.cn"}},
     {"key": "未来","name": "未来 • APP","type": 3,"api": "csp_AppWL","searchable": 1,"quickSearch": 1,"filterable": 0},
